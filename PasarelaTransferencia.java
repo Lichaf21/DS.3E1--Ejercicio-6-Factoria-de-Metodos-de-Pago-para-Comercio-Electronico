@@ -1,0 +1,1 @@
+public class PasarelaTransferencia implements PasarelaPago { public ComprobantePago cobrar(double monto) { if (monto < 50) throw new IllegalArgumentException("Transferencia: mínimo $50"); return new ComprobantePago("Transferencia", monto*1.01, "PENDIENTE-SIMULADO"); } }

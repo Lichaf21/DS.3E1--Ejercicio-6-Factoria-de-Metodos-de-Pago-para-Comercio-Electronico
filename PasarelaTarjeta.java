@@ -1,0 +1,1 @@
+public class PasarelaTarjeta implements PasarelaPago { public ComprobantePago cobrar(double monto) { if (monto < 100) throw new IllegalArgumentException("Tarjeta: mínimo $100"); return new ComprobantePago("Tarjeta", monto*1.03, "APROBADO-SIMULADO"); } }

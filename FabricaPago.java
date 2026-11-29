@@ -1,0 +1,1 @@
+public abstract class FabricaPago { public final PasarelaPago construir(double monto) { if (monto <= 0) throw new IllegalArgumentException("Monto inválido"); PasarelaPago p = crearPasarela(); if (p == null) throw new IllegalStateException("Pasarela nula"); return p; } protected abstract PasarelaPago crearPasarela(); }
